@@ -1,0 +1,86 @@
+{
+  "baseline_logit": -0.5494777782002699,
+  "examples": [
+    {
+      "time_utc": "2024-01-31T23:37:00+00:00",
+      "actual_end_within_10_min": true,
+      "score": 1.2948740220843986,
+      "base_score": -0.5494777782002699,
+      "threshold": 0.6545461506664472,
+      "ammonium": 1.096082329750061,
+      "negative_paths": [
+        {
+          "tree": 9,
+          "contribution": -0.02860011259585822,
+          "conditions": [
+            {
+              "feature": "BIOLOGY.LINE 3 TANK 1.O2.SETPOINT",
+              "condition": "> 0.000000",
+              "value": 1.0
+            },
+            {
+              "feature": "BIOLOGY.LINE 3.PROCESSPHASE.INLET TANK minutes since observed entry",
+              "condition": "> 21.000000",
+              "value": 45.0
+            },
+            {
+              "feature": "BIOLOGY.LINE 3.PROCESSPHASE.INLET TANK",
+              "condition": "not category 1.0",
+              "value": 2.0
+            },
+            {
+              "feature": "BIOLOGY.LINE 3.PHASECODE.SETPOINT minutes since observed entry",
+              "condition": "> 30.937500",
+              "value": 45.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "time_utc": "2024-02-01T04:07:00+00:00",
+      "actual_end_within_10_min": false,
+      "score": 0.8294585872203458,
+      "base_score": -0.5494777782002699,
+      "threshold": 0.6545461506664472,
+      "ammonium": 1.6625992059707642,
+      "negative_paths": [
+        {
+          "tree": 10,
+          "contribution": -0.09126547520070522,
+          "conditions": [
+            {
+              "feature": "BIOLOGY.LINE 3 TANK 1.O2.SETPOINT",
+              "condition": "<= 1.000000",
+              "value": 1.0
+            },
+            {
+              "feature": "BIOLOGY.LINE 3.PHASECODE.SETPOINT",
+              "condition": "not category 1222.0",
+              "value": 2122.0
+            },
+            {
+              "feature": "BIOLOGY.LINE 3 TANK 1.NO3",
+              "condition": "<= 0.562686",
+              "value": null
+            },
+            {
+              "feature": "BIOLOGY.LINE 3 TANK 1.NH4",
+              "condition": "> 1.487164",
+              "value": 1.6625992059707642
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "test": {
+    "tp": 572,
+    "predicted": 720,
+    "positives": 707,
+    "n": 2107,
+    "precision": 0.7944444444444444,
+    "recall": 0.809052333804809,
+    "f1": 0.8016818500350386
+  }
+}
